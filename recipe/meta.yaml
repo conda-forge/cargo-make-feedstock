@@ -1,5 +1,5 @@
 {% set name = "cargo-make" %}
-{% set version = "0.37.24" %}
+{% set version = "0.37.26" %}
 
 package:
   name: {{ name|lower }}
@@ -7,10 +7,10 @@ package:
 
 source:
   url: https://github.com/sagiegurari/cargo-make/archive/refs/tags/{{ version }}.tar.gz
-  sha256: a7f6f7332862442e6020e8d8b2568a6fa8eed28156be0dddd61982e1e644cf02
+  sha256: 2d181fd5c7c365c1d7a516dae134abe60a229126cceb3bdaedbedfcddaa5f968
 
 build:
-  binary_relocation: false
+  binary_relocation: false  # [not linux]
   number: 0
 
 requirements:
